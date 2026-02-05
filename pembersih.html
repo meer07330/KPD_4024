@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <title>Pembersih Storage</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            padding: 50px; 
+            text-align: center; 
+            background-color: #f4f4f4;
+        }
+        button { 
+            font-size: 20px; 
+            padding: 15px 30px; 
+            cursor: pointer; 
+            background-color: #dc3545; 
+            color: white; 
+            border: none; 
+            border-radius: 5px;
+        }
+        h1 { color: #dc3545; }
+    </style>
+</head>
+<body>
+
+    <h1>Alat Pembersih Data Produk</h1>
+    <p>Tekan butang ini untuk memadam data produk lama ('produkMewah') dari memori pelayar.</p>
+    
+    <button onclick="bersihkanStorage()">PADAM DATA LAMA</button>
+    
+    <p id="mesej" style="color: green; font-weight: bold; font-size: 1.2rem;"></p>
+
+    <script>
+        function bersihkanStorage() {
+            // Ini adalah kod yang memadam data lama
+            localStorage.removeItem('produkMewah');
+            
+            // Beri maklum balas kepada pengguna
+            let mesejPenuh = "BERJAYA! Data 'produkMewah' telah dipadam.";
+            document.getElementById('mesej').innerText = mesejPenuh;
+            alert(mesejPenuh + "\n\nSekarang anda boleh buka semula fail index.html anda.");
+        }
+    </script>
+
+</body>
+</html>

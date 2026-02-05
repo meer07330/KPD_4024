@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Brand Luxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MULTI BRAND LUXURY</h1>
+        <p>Pakaian Mewah Dan Esklusif</p>
+    </header>
+
+    <div class="container">
+        <main>
+            <h2>Koleksi Terkini</h2>
+            <div id="senarai-produk">
+                </div>
+        </main>
+
+        <aside id="troli-beli-belah">
+            <h2>Troli Anda</h2>
+            <div id="troli-items">
+                <p class="troli-kosong">Troli anda kosong.</p>
+            </div>
+            <hr>
+            <div class="troli-jumlah">
+                <strong>Jumlah:</strong>
+                <span id="troli-jumlah">RM 0.00</span>
+            </div>
+            <button class="btn-checkout" onclick="bukaModalBayaran()">Bayar Sekarang</button>
+        </aside>
+    </div>
+
+    <div id="modal-bayaran" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <span class="modal-close" onclick="tutupModal()">&times;</span>
+            <h2>Sahkan Pembayaran</h2>
+            <p>Tidak Mengapa Barang Yang Kita Beli Ini Mahal Tetapi Kualitinya Bagus Kerana Alah Membeli , Menang Memakai .</p>
+            
+            <form id="borang-bayaran">
+                <div class="form-group">
+                    <label for="nama-penuh">Nama Penuh:</label>
+                    <input type="text" id="nama-penuh" placeholder="Nama Anda" required>
+                </div>
+                <div class="form-group">
+                    <label for="emel">Emel:</label>
+                    <input type="email" id="emel" placeholder="emel@anda.com" required>
+                </div>
+                <div class="form-group">
+    <label for="tarikh-hantar">Tarikh Penghantaran:</label>
+    <input type="date" id="tarikh-hantar" required>
+</div>
+
+<div class="form-group">
+    <label for="jenis-pembelian">Jenis Pembelian:</label>
+    <select id="jenis-pembelian" required>
+        <option value="" disabled selected>Pilih kaedah bayaran...</option>
+        <option value="Perbankan Atas Talian">Perbankan Atas Talian</option>
+        <option value="Kad Kredit/Debit">Kad Kredit/Debit</option>
+        <option value="E-Wallet">E-Wallet</option>
+        <option value="Cash On Delivery">Cash On Delivery</option>
+    </select>
+</div>
+                <hr>
+                <div class="form-group">
+                    <label>Jumlah Bayaran:</label>
+                    <strong id="modal-jumlah-bayaran">RM 0.00</strong>
+                </div>
+                
+                <button type="submit" class="btn-submit-bayaran">Sahkan Bayaran</button>
+            </form>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

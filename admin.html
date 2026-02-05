@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Multi Brand Luxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ADMIN PANEL</h1>
+        <p>Pengurusan Inventori MULTI BRAND LUXURY</p>
+    </header>
+
+    <div class="container-admin">
+        <section class="admin-form-container">
+            <h2>Tambah Produk Baru</h2>
+            <form id="borang-tambah-produk">
+                <div class="form-group">
+                    <label for="nama-produk">Nama Produk:</label>
+                    <input type="text" id="nama-produk" required>
+                </div>
+                <div class="form-group">
+                    <label for="jenama-produk">Jenama:</label>
+                    <input type="text" id="jenama-produk" required>
+                </div>
+                <div class="form-group">
+                    <label for="jenis-produk">Jenis (cth: Baju, Seluar, Jam):</label>
+                    <input type="text" id="jenis-produk" required>
+                </div>
+                <div class="form-group">
+                    <label for="harga-produk">Harga (cth: 4500):</label>
+                    <input type="number" id="harga-produk" required>
+                </div>
+  
+
+<div class="form-group">
+    <label for="saiz-produk">Saiz (Dipisah dengan koma, cth: S,M,L):</label>
+    <input type="text" id="saiz-produk" placeholder="S,M,L,XL" required>
+</div>
+<hr>
+<p style="text-align: center; font-style: italic;">--- Untuk Produk Set (Blazer/Kasut) ---</p>
+<div class="form-group">
+    <label for="saiz-baju">Saiz Baju (cth: S,M,L):</label>
+    <input type="text" id="saiz-baju" placeholder="S,M,L">
+</div>
+<div class="form-group">
+    <label for="saiz-seluar">Saiz Seluar (cth: 30,32,34):</label>
+    <input type="text" id="saiz-seluar" placeholder="30,32,34">
+</div>
+<div class="form-group">
+    <label for="saiz-kasut">Saiz Kasut (cth: 40,41,42):</label>
+    <input type="text" id="saiz-kasut" placeholder="40,41,42">
+</div>
+<hr>
+<div class="form-group">
+    <label for="imej-produk">URL Imej:</label>
+                <div class="form-group">
+                    <label for="imej-produk">URL Imej:</label>
+                    <input type="text" id="imej-produk" placeholder="https://... (Guna placeholder jika tiada)">
+                </div>
+                <button type="submit" class="btn-submit">Tambah Produk</button>
+            </form>
+        </section>
+
+        <section class="admin-produk-list">
+            <h2>Inventori Sedia Ada</h2>
+            <div id="senarai-admin-produk">
+                </div>
+        </section>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
